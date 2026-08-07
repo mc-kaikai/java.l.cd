@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>欢迎来到 java.l.cd</title>
+    <style>
+        /* ===== 全局重置 & 字体 ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(145deg, #0b0f1a 0%, #1a1f2e 100%);
+            color: #e8edf5;
+            padding: 20px;
+        }
+
+        /* ===== 主卡片 ===== */
+        .container {
+            max-width: 780px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 48px;
+            padding: 60px 44px;
+            text-align: center;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            transition: transform 0.25s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-3px);
+        }
+
+        /* ===== 图标 / Logo 占位 ===== */
+        .icon-wrapper {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 88px;
+            height: 88px;
+            border-radius: 28px;
+            background: linear-gradient(145deg, #2a3142, #1e2332);
+            margin-bottom: 28px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .icon-wrapper svg {
+            width: 44px;
+            height: 44px;
+            fill: none;
+            stroke: #6c8cff;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* ===== 标题 ===== */
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            background: linear-gradient(145deg, #ffffff 20%, #a0b4e0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            word-break: break-word;
+        }
+
+        /* ===== 分割装饰 ===== */
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #6c8cff, transparent);
+            margin: 24px auto 28px;
+            border-radius: 4px;
+        }
+
+        /* ===== 正文描述 ===== */
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 520px;
+            margin: 0 auto 32px;
+            font-weight: 350;
+        }
+
+        .description strong {
+            color: #b8cbff;
+            font-weight: 500;
+        }
+
+        /* ===== 状态标签 ===== */
+        .status-badge {
+            display: inline-block;
+            padding: 8px 28px;
+            border-radius: 60px;
+            background: rgba(108, 140, 255, 0.12);
+            border: 1px solid rgba(108, 140, 255, 0.18);
+            color: #8aacff;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.6px;
+            margin-bottom: 8px;
+            backdrop-filter: blur(4px);
+        }
+
+        /* ===== 联系方式 ===== */
+        .contact {
+            margin-top: 16px;
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 0.3px;
+        }
+
+        .contact a {
+            color: #8aacff;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact a:hover {
+            color: #b8cbff;
+            text-decoration: underline;
+        }
+
+        /* ===== 页脚时间 ===== */
+        .footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.25);
+            letter-spacing: 0.4px;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            padding-top: 28px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* ===== 响应式 ===== */
+        @media (max-width: 540px) {
+            .container {
+                padding: 40px 24px;
+                border-radius: 32px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .icon-wrapper {
+                width: 72px;
+                height: 72px;
+            }
+
+            .icon-wrapper svg {
+                width: 34px;
+                height: 34px;
+            }
+
+            .description {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== 图标 ===== -->
+        <div class="icon-wrapper">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+            </svg>
+        </div>
+
+        <!-- ===== 标题 ===== -->
+        <h1>java.l.cd</h1>
+
+        <div class="divider"></div>
+
+        <!-- ===== 状态 ===== -->
+        <div class="status-badge">🟢 运行中 · 2026</div>
+
+        <!-- ===== 描述 ===== -->
+        <p class="description">
+            欢迎来到 <strong>java.l.cd</strong>。<br />
+            这里目前还在精心打磨中，很快会有更有趣的内容呈现。
+        </p>
+
+        <!-- ===== 联系方式 ===== -->
+        <div class="contact">
+            📧 联系邮箱：<a href="mailto:hi@mcjava.cc">hi@mcjava.cc</a>
+        </div>
+
+        <!-- ===== 页脚：显示当前时间 ===== -->
+        <div class="footer">
+            <span id="current-time">⏱️ 加载中...</span>
+        </div>
+
+    </div>
+
+    <script>
+        function updateTime() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('current-time').textContent =
+                `⏱️ ${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+        }
+
+        // 立即执行一次，避免刚打开时显示"加载中..."
+        updateTime();
+
+        // 每秒钟更新一次
+        setInterval(updateTime, 1000);
+    </script>
+
+</body>
+</html>
